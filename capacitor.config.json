@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.newsapp",
+  "appName": "NewsApp",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

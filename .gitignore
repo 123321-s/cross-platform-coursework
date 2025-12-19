@@ -1,0 +1,22 @@
+node_modules/
+package-lock.json # Іноді залишають, але для навчальних цілей можна ігнорувати, щоб уникнути конфліктів
+npm-debug.log
+
+dist/
+build/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+.env
+.env.local
+
+android/.gradle/
+android/local.properties
+android/*/build/
+android/.idea/
+android/app/build/
+android/app/src/main/assets/public/*
+android/capacitor.settings.gradle
